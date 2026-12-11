@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="Reserve your table online at Crunch Kitchen in Gazipur, Dhaka, Bangladesh. Instant confirmation for couples, families, and groups." />
+  <link rel="shortcut icon" href="images/favicon.png" type="image/png" />
+
+  <title>Book A Table — Crunch Kitchen</title>
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" crossorigin="anonymous" />
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+</head>
+
+<body class="sub_page">
+
+  <div class="hero_area">
+    <div class="bg-box">
+      <img src="images/hero-bg.jpg" alt="Crunch kitchen backdrop" />
+    </div>
+
+    <!-- Header -->
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container">
+          <a class="navbar-brand" href="index.html">
+            <span>Crunch</span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="book.html">Book Table <span class="sr-only">(current)</span></a>
+              </li>
+            </ul>
+            <div class="user_option">
+              <a href="#" class="user_link icon-btn" aria-label="Guest profile and order history">
+                <i class="fa fa-user" aria-hidden="true"></i>
+              </a>
+              <a class="cart_link icon-btn" href="#" aria-label="Open shopping cart">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" />
+                </svg>
+                <span class="cart-badge empty">0</span>
+              </a>
+              <button class="icon-btn nav_search-btn" type="button" aria-label="Search menu">
+                <i class="fa fa-search" aria-hidden="true"></i>
+              </button>
+              <a href="menu.html" class="order_online">
+                Order Online
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="subpage_banner">
+      <div class="container">
+        <h1>Reserve Your Table</h1>
+        <p>Join us for dinner, weekend celebrations, or late-night bites in our downtown dining room.</p>
+        <div class="breadcrumb_pill">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Book Table</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Book Section -->
+  <section class="book_section layout_padding">
+    <div class="container">
+      <div class="heading_container reveal">
+        <span class="section_tag">Instant Confirmation</span>
+        <h2>Book A <span>Table</span></h2>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="form_container reveal" data-animate="fade-left">
+            <form id="bookingForm" novalidate>
+              <div>
+                <input type="text" id="bookingName" class="form-control" placeholder="Your Full Name" required />
+              </div>
+              <div>
+                <input type="tel" id="bookingPhone" class="form-control" placeholder="Phone Number" required />
+              </div>
+              <div>
+                <input type="email" id="bookingEmail" class="form-control" placeholder="Your Email" required />
+              </div>
+              <div>
+                <select id="bookingGuests" class="form-control nice-select wide" required>
+                  <option value="" disabled selected>How many persons?</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6+">6+ Guests</option>
+                </select>
+              </div>
+              <div class="row">
+                <div class="col-sm-6">
+                  <input type="date" id="bookingDate" class="form-control" required />
+                </div>
+                <div class="col-sm-6">
+                  <select id="bookingTime" class="form-control nice-select wide" required>
+                    <option value="6:00 PM">6:00 PM</option>
+                    <option value="7:00 PM" selected>7:00 PM</option>
+                    <option value="8:00 PM">8:00 PM</option>
+                    <option value="9:00 PM">9:00 PM</option>
+                  </select>
+                </div>
+              </div>
+              <div class="btn_box">
+                <button type="submit">Book Now <i class="fa fa-calendar-check-o" aria-hidden="true"></i></button>
+              </div>
+              <div id="bookingConfirmation" class="booking-confirmation" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="map_container reveal" data-animate="fade-right">
+            <iframe
+              title="Crunch Restaurant Location Map in Gazipur, Dhaka, Bangladesh"
+              loading="lazy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=90.3800%2C23.9750%2C90.4600%2C24.0250&amp;layer=mapnik&amp;marker=23.9999%2C90.4203">
+            </iframe>
+            <div class="map_overlay_card">
+              <div>
+                <h6>Crunch Gazipur Flagship</h6>
+                <p><i class="fa fa-map-marker mr-1" aria-hidden="true"></i> Gazipur, Dhaka, Bangladesh &bull; Open 10 AM - 10 PM</p>
+              </div>
+              <a href="https://www.openstreetmap.org/?mlat=23.9999&amp;mlon=90.4203#map=14/23.9999/90.4203" target="_blank" rel="noopener noreferrer">Directions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 footer-col">
+          <div class="footer_contact">
+            <h4>Contact Us</h4>
+            <div class="contact_link_box">
+              <a href="book.html">
+                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                <span>Gazipur, Dhaka, Bangladesh</span>
+              </a>
+              <a href="tel:+8801943726342">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+                <span>Call +880 1943 726342</span>
+              </a>
+              <a href="mailto:crunch@gmail.com">
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+                <span>crunch@gmail.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 footer-col">
+          <div class="footer_detail">
+            <a href="index.html" class="footer-logo">Crunch</a>
+            <p>
+              Craft smash burgers, wood-fired artisan pizzas, and bold comfort classics made fresh daily with responsibly sourced ingredients.
+            </p>
+            <div class="footer_social">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fa fa-pinterest" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 footer-col">
+          <h4>Opening Hours</h4>
+          <p>Everyday</p>
+          <p>10.00 Am - 10.00 Pm</p>
+        </div>
+      </div>
+
+      <div class="footer-info">
+        <p>
+          &copy; <span class="displayYear"></span> Crunch Kitchen. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <script src="js/custom.js"></script>
+</body>
+
+</html>

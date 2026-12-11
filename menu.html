@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="Explore Crunch's full menu of gourmet smash burgers, stone-baked pizzas, pasta, and crispy truffle fries in Gazipur, Dhaka, Bangladesh." />
+  <link rel="shortcut icon" href="images/favicon.png" type="image/png" />
+
+  <title>Menu — Crunch Kitchen</title>
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" crossorigin="anonymous" />
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+</head>
+
+<body class="sub_page">
+
+  <div class="hero_area">
+    <div class="bg-box">
+      <img src="images/hero-bg.jpg" alt="Crunch kitchen backdrop" />
+    </div>
+
+    <!-- Header -->
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container">
+          <a class="navbar-brand" href="index.html">
+            <span>Crunch</span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="menu.html">Menu <span class="sr-only">(current)</span></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="book.html">Book Table</a>
+              </li>
+            </ul>
+            <div class="user_option">
+              <a href="#" class="user_link icon-btn" aria-label="Guest profile and order history">
+                <i class="fa fa-user" aria-hidden="true"></i>
+              </a>
+              <a class="cart_link icon-btn" href="#" aria-label="Open shopping cart">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" />
+                </svg>
+                <span class="cart-badge empty">0</span>
+              </a>
+              <button class="icon-btn nav_search-btn" type="button" aria-label="Search menu">
+                <i class="fa fa-search" aria-hidden="true"></i>
+              </button>
+              <a href="book.html" class="order_online">
+                Book A Table
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="subpage_banner">
+      <div class="container">
+        <h1>Our Signature Menu</h1>
+        <p>Made fresh to order with dry-aged beef, 48-hour fermented dough, and seasonal local produce.</p>
+        <div class="breadcrumb_pill">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Menu</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Food Section -->
+  <section class="food_section layout_padding">
+    <div class="container">
+      <div class="heading_container heading_center reveal">
+        <span class="section_tag">Order Online</span>
+        <h2>Crafted <span>Favorites</span></h2>
+      </div>
+
+      <div class="menu_controls reveal" data-delay="80">
+        <ul class="filters_menu">
+          <li class="active" data-filter="*">All</li>
+          <li data-filter=".burger">Burger</li>
+          <li data-filter=".pizza">Pizza</li>
+          <li data-filter=".pasta">Pasta</li>
+          <li data-filter=".fries">Fries</li>
+        </ul>
+
+        <div class="menu_search_bar">
+          <i class="fa fa-search" aria-hidden="true"></i>
+          <input type="text" id="menuSearchInput" placeholder="Filter dishes by name or ingredient..." aria-label="Filter menu dishes" />
+        </div>
+      </div>
+
+      <div class="filters-content">
+        <div class="row grid">
+          <div class="col-sm-6 col-lg-4 all pizza">
+            <div class="box reveal" data-delay="0">
+              <span class="dish_badge">Chef's Pick</span>
+              <span class="dish_rating"><i class="fa fa-star" aria-hidden="true"></i> 4.9</span>
+              <div class="img-box">
+                <img src="images/f1.png" alt="Truffle Margherita Pizza" />
+              </div>
+              <div class="detail-box">
+                <h5>Truffle Margherita Pizza</h5>
+                <p>San Marzano tomato, fior di latte mozzarella, fresh basil &amp; truffle oil.</p>
+                <div class="options">
+                  <h6>$20</h6>
+                  <button type="button" class="add-to-cart-btn" data-id="pizza-margherita" data-name="Truffle Margherita Pizza" data-price="20" data-image="images/f1.png" aria-label="Add Truffle Margherita Pizza to cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all burger">
+            <div class="box reveal" data-delay="70">
+              <span class="dish_badge">Best Seller</span>
+              <span class="dish_rating"><i class="fa fa-star" aria-hidden="true"></i> 4.9</span>
+              <div class="img-box">
+                <img src="images/f2.png" alt="Double Smash Burger" />
+              </div>
+              <div class="detail-box">
+                <h5>Double Smash Burger</h5>
+                <p>Double seared beef patties, aged cheddar, caramelized onions &amp; house sauce.</p>
+                <div class="options">
+                  <h6>$15</h6>
+                  <button type="button" class="add-to-cart-btn" data-id="burger-wagyu" data-name="Double Smash Burger" data-price="15" data-image="images/f2.png" aria-label="Add Double Smash Burger to cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all pizza">
+            <div class="box reveal" data-delay="140">
+              <span class="dish_badge">Spicy</span>
+              <span class="dish_rating"><i class="fa fa-star" aria-hidden="true"></i> 4.8</span>
+              <div class="img-box">
+                <img src="images/f3.png" alt="Hot Honey Pepperoni" />
+              </div>
+              <div class="detail-box">
+                <h5>Hot Honey Pepperoni</h5>
+                <p>Crispy cup-and-char pepperoni, mozzarella &amp; chili-infused wildflower honey.</p>
+                <div class="options">
+                  <h6>$17</h6>
+                  <button type="button" class="add-to-cart-btn" data-id="pizza-pepperoni" data-name="Hot Honey Pepperoni" data-price="17" data-image="images/f3.png" aria-label="Add Hot Honey Pepperoni to cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all pasta">
+            <div class="box reveal" data-delay="0">
+              <span class="dish_badge">Creamy</span>
+              <span class="dish_rating"><i class="fa fa-star" aria-hidden="true"></i> 4.8</span>
+              <div class="img-box">
+                <img src="images/f4.png" alt="Creamy Garlic Alfredo" />
+              </div>
+              <div class="detail-box">
+                <h5>Creamy Garlic Alfredo</h5>
+                <p>Silky parmesan cream sauce tossed with herb-roasted garlic &amp; al dente pasta.</p>
+                <div class="options">
+                  <h6>$18</h6>
+                  <button type="button" class="add-to-cart-btn" data-id="pasta-alfredo" data-name="Creamy Garlic Alfredo" data-price="18" data-image="images/f4.png" aria-label="Add Creamy Garlic Alfredo to cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all fries">
+            <div class="box reveal" data-delay="70">
+              <span class="dish_badge">Crispy Side</span>
+              <span class="dish_rating"><i class="fa fa-star" aria-hidden="true"></i> 4.7</span>
+              <div class="img-box">
+                <img src="images/f5.png" alt="Truffle Parmesan Fries" />
+              </div>
+              <div class="detail-box">
+                <h5>Truffle Parmesan Fries</h5>
+                <p>Twice-cooked golden shoestring fries dusted with aged parmesan &amp; parsley.</p>
+                <div class="options">
+                  <h6>$10</h6>
+                  <button type="button" class="add-to-cart-btn" data-id="fries-truffle" data-name="Truffle Parmesan Fries" data-price="10" data-image="images/f5.png" aria-label="Add Truffle Parmesan Fries to cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all pizza">
+            <div class="box reveal" data-delay="140">
+              <span class="dish_badge">Wood-Fired</span>
+              <span class="dish_rating"><i class="fa fa-star" aria-hidden="true"></i> 4.8</span>
+              <div class="img-box">
+                <img src="images/f6.png" alt="Wood-Fired Supreme" />
+              </div>
+              <div class="detail-box">
+                <h5>Wood-Fired Supreme</h5>
+                <p>Roasted bell peppers, charred mushrooms, smoked sausage &amp; herb crust.</p>
+                <div class="options">
+                  <h6>$15</h6>
+                  <button type="button" class="add-to-cart-btn" data-id="pizza-supreme" data-name="Wood-Fired Supreme" data-price="15" data-image="images/f6.png" aria-label="Add Wood-Fired Supreme to cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all burger">
+            <div class="box reveal" data-delay="0">
+              <span class="dish_badge">Smoky</span>
+              <span class="dish_rating"><i class="fa fa-star" aria-hidden="true"></i> 4.8</span>
+              <div class="img-box">
+                <img src="images/f7.png" alt="Smoky BBQ Bacon Burger" />
+              </div>
+              <div class="detail-box">
+                <h5>Smoky BBQ Bacon Burger</h5>
+                <p>Flame-grilled patty, applewood smoked bacon, crispy shallots &amp; hickory BBQ.</p>
+                <div class="options">
+                  <h6>$12</h6>
+                  <button type="button" class="add-to-cart-btn" data-id="burger-bbq" data-name="Smoky BBQ Bacon Burger" data-price="12" data-image="images/f7.png" aria-label="Add Smoky BBQ Bacon Burger to cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all burger">
+            <div class="box reveal" data-delay="70">
+              <span class="dish_badge">Crunchy</span>
+              <span class="dish_rating"><i class="fa fa-star" aria-hidden="true"></i> 4.9</span>
+              <div class="img-box">
+                <img src="images/f8.png" alt="Crispy Brioche Chicken" />
+              </div>
+              <div class="detail-box">
+                <h5>Crispy Brioche Chicken</h5>
+                <p>Buttermilk-fried chicken breast, spicy slaw &amp; dill pickles on toasted brioche.</p>
+                <div class="options">
+                  <h6>$14</h6>
+                  <button type="button" class="add-to-cart-btn" data-id="burger-chicken" data-name="Crispy Brioche Chicken" data-price="14" data-image="images/f8.png" aria-label="Add Crispy Brioche Chicken to cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all pasta">
+            <div class="box reveal" data-delay="140">
+              <span class="dish_badge">Zesty</span>
+              <span class="dish_rating"><i class="fa fa-star" aria-hidden="true"></i> 4.7</span>
+              <div class="img-box">
+                <img src="images/f9.png" alt="Spicy Arrabbiata Penne" />
+              </div>
+              <div class="detail-box">
+                <h5>Spicy Arrabbiata Penne</h5>
+                <p>Slow-simmered crushed tomatoes, Calabrian chilies, garlic &amp; extra virgin olive oil.</p>
+                <div class="options">
+                  <h6>$10</h6>
+                  <button type="button" class="add-to-cart-btn" data-id="pasta-arrabbiata" data-name="Spicy Arrabbiata Penne" data-price="10" data-image="images/f9.png" aria-label="Add Spicy Arrabbiata Penne to cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14.26l.03-.12L8.1 12h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42c-.14 0-.25-.11-.26-.24z" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="emptyMenuState" class="empty-menu-state">
+          <i class="fa fa-cutlery fa-2x mb-2" aria-hidden="true"></i>
+          <h5>No dishes found</h5>
+          <p class="mb-0">Try another category or clear your search filter.</p>
+        </div>
+      </div>
+
+      <div class="btn-box reveal">
+        <a href="book.html">Reserve A Table <i class="fa fa-calendar" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 footer-col">
+          <div class="footer_contact">
+            <h4>Contact Us</h4>
+            <div class="contact_link_box">
+              <a href="book.html">
+                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                <span>Gazipur, Dhaka, Bangladesh</span>
+              </a>
+              <a href="tel:+8801943726342">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+                <span>Call +880 1943 726342</span>
+              </a>
+              <a href="mailto:crunch@gmail.com">
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+                <span>crunch@gmail.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 footer-col">
+          <div class="footer_detail">
+            <a href="index.html" class="footer-logo">Crunch</a>
+            <p>
+              Craft smash burgers, wood-fired artisan pizzas, and bold comfort classics made fresh daily with responsibly sourced ingredients.
+            </p>
+            <div class="footer_social">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fa fa-pinterest" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 footer-col">
+          <h4>Opening Hours</h4>
+          <p>Everyday</p>
+          <p>10.00 Am - 10.00 Pm</p>
+        </div>
+      </div>
+
+      <div class="footer-info">
+        <p>
+          &copy; <span class="displayYear"></span> Crunch Kitchen. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <script src="js/custom.js"></script>
+</body>
+
+</html>
